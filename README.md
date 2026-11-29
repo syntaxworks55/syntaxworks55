@@ -1,5 +1,5 @@
 <h1 align="center">Sahith</h1>
-<h3 align="center">AI Engineer | Competitive Programmer |  Learning, Always Building</h3>
+<h3 align="center">AI Engineer | Competitive Programmer </h3>
 
 ---
 
