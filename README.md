@@ -1,4 +1,4 @@
-<h1 align="center">Sahit</h1>
+<h1 align="center">Sahithh</h1>
 <h3 align="center">AI Engineer | Competitive Programmer </h3>
 
 ---
